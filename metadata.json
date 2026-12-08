@@ -1,0 +1,6 @@
+{
+  "name": "ClaraDesk AI Customer Support",
+  "description": "Intelligent AI customer support assistant for natural-language inquiry resolution, context-aware conversations, and structured case intake.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
